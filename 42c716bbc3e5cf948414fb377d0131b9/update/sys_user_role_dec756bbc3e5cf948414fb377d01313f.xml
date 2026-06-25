@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default user role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>Tbg3yCJ1M8Whd466zHixO6sqJ49nLeL24F2vkJU1ryA=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_859355_mytesta_0.user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin_atul</sys_created_by>
+        <sys_created_on>2026-06-25 05:26:51</sys_created_on>
+        <sys_id>dec756bbc3e5cf948414fb377d01313f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_859355_mytesta_0.user</sys_name>
+        <sys_package display_value="MytestAppGithub" source="x_859355_mytesta_0">42c716bbc3e5cf948414fb377d0131b9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="MytestAppGithub">42c716bbc3e5cf948414fb377d0131b9</sys_scope>
+        <sys_update_name>sys_user_role_dec756bbc3e5cf948414fb377d01313f</sys_update_name>
+        <sys_updated_by>admin_atul</sys_updated_by>
+        <sys_updated_on>2026-06-25 05:26:51</sys_updated_on>
+    </sys_user_role>
+</record_update>

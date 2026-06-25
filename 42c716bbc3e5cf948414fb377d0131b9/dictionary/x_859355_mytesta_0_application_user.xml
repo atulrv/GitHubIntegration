@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ccaddeb7c329cf948414fb377d01316d" label="Application user" max_length="40" name="x_859355_mytesta_0_application_user" type="collection">
+        <element label="Designation" max_length="40" name="designation" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="User name" max_length="32" name="user_name" reference="imp_user" type="reference"/>
+        <index name="index">
+            <element name="user_name"/>
+        </index>
+    </element>
+</database>
