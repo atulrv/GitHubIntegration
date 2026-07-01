@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_859355_mytesta_0_application_user</name>
+        <operation display_value="delete">delete</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin_atul</sys_created_by>
+        <sys_created_on>2026-06-25 05:52:31</sys_created_on>
+        <sys_id>06ad92f7c329cf948414fb377d0131ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_859355_mytesta_0_application_user</sys_name>
+        <sys_package display_value="MytestAppGithub" source="x_859355_mytesta_0">42c716bbc3e5cf948414fb377d0131b9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="MytestAppGithub">42c716bbc3e5cf948414fb377d0131b9</sys_scope>
+        <sys_update_name>sys_security_acl_06ad92f7c329cf948414fb377d0131ff</sys_update_name>
+        <sys_updated_by>admin_atul</sys_updated_by>
+        <sys_updated_on>2026-06-25 05:52:31</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>
